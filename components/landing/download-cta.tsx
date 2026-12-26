@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { STORE_LINKS } from "@/lib/store-links";
 
 export function DownloadCTA() {
   return (
@@ -38,7 +39,7 @@ export function DownloadCTA() {
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
             {/* App Store */}
             <a
-              href="#"
+              href={STORE_LINKS.customer.ios}
               className="group flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 px-7 py-4 transition-all hover:bg-white/20 hover:border-white/25 hover:-translate-y-0.5"
             >
               <svg
@@ -61,7 +62,7 @@ export function DownloadCTA() {
 
             {/* Google Play */}
             <a
-              href="#"
+              href={STORE_LINKS.customer.android}
               className="group flex items-center gap-3 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/15 px-7 py-4 transition-all hover:bg-white/20 hover:border-white/25 hover:-translate-y-0.5"
             >
               <svg
@@ -82,6 +83,24 @@ export function DownloadCTA() {
               </div>
             </a>
           </div>
+
+          <p id="riders" className="mt-8 text-sm text-white/70">
+            Want to earn as a rider? Get GoShats Rider for{" "}
+            <a
+              href={STORE_LINKS.rider.ios}
+              className="font-semibold text-white underline underline-offset-4"
+            >
+              iPhone
+            </a>{" "}
+            or{" "}
+            <a
+              href={STORE_LINKS.rider.android}
+              className="font-semibold text-white underline underline-offset-4"
+            >
+              Android
+            </a>
+            .
+          </p>
         </motion.div>
       </div>
     </section>

@@ -29,7 +29,7 @@ const FEATURES = [
     icon: ShieldCheck,
     title: "Verified Riders",
     description:
-      "Every rider is background-checked and trained. Your packages are in safe hands.",
+      "Our team checks every new rider's ID and vehicle papers before their first delivery.",
     accent: "#10B981",
   },
   {
@@ -43,7 +43,7 @@ const FEATURES = [
     icon: CreditCard,
     title: "Secure Payments",
     description:
-      "Pay with card or wallet, protected by Paystack. Every transaction is encrypted.",
+      "Pay by card on Paystack's secure page, or in cash on delivery.",
     accent: "#DAA520",
   },
   {

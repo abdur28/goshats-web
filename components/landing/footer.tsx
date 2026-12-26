@@ -6,12 +6,9 @@ const FOOTER_LINKS = {
     { label: "How It Works", href: "#how-it-works" },
     { label: "Features", href: "#features" },
     { label: "Download", href: "#download" },
-    { label: "Become a Rider", href: "#download" },
+    { label: "Become a Rider", href: "#riders" },
   ],
   Company: [
-    { label: "About Us", href: "#" },
-    { label: "Careers", href: "#" },
-    { label: "Blog", href: "#" },
     { label: "Contact", href: "/contact" },
   ],
   Legal: [

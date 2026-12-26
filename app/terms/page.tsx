@@ -8,12 +8,6 @@ export const metadata = {
 };
 
 export default function TermsOfServicePage() {
-  const lastUpdated = new Date().toLocaleDateString('en-US', {
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-  });
-
   return (
     <div className="min-h-screen bg-neutral-50 py-12 px-4 sm:px-6 lg:px-8 selection:bg-neutral-900 selection:text-white">
       <div className="max-w-4xl mx-auto">
@@ -35,7 +29,7 @@ export default function TermsOfServicePage() {
                 Terms of Service
               </h1>
             </div>
-            <p className="text-sm font-medium text-neutral-500 uppercase tracking-wider">Effective Date: {lastUpdated}</p>
+            <p className="text-sm font-medium text-neutral-500 uppercase tracking-wider">Effective Date: May 10, 2026</p>
           </header>
 
           <div className="space-y-10 text-neutral-600 leading-relaxed text-sm md:text-base">
